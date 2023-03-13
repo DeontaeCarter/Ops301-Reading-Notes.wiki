@@ -26,7 +26,9 @@
 2. What is a packet?
 * Packet is the name given to a discrete unit of data in a typical Ethernet network.
 3. What 3 high-level things does Wireshark accomplish?
-* Trace connections, view the contents of suspect network transactions and identify bursts of network traffic.
+* Packet Capture: grabs an overview of the entire streams of traffic
+* Filtering: applies settings so you only see the info you need to see
+* Visualization: Permits the viewing of conversations overs networks.
 
 [Wireshark and it's Uses](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
 ## Things I want to know more about
