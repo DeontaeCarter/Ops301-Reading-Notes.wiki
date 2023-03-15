@@ -6,7 +6,7 @@
 * 8-bit decimal numbers or octets. 
 3. Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
 * 0–255.
-4 .What does the final digit after the “/” represent in an IPv4 address?
+4. What does the final digit after the “/” represent in an IPv4 address?
 * Subnet Mask
 5. How many IP addresses are in the CIDR block 10.0.0.0/24?
 *  256 
